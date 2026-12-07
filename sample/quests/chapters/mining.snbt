@@ -1,0 +1,42 @@
+{
+	id: "0000000000000002"
+	group: ""
+	order_index: 1
+	filename: "mining"
+	icon: "minecraft:iron_pickaxe"
+	quests: [
+		{
+			x: 0.0d
+			y: 0.0d
+			id: "00000000000000A0"
+			tasks: [{
+				id: "00000000000000A1"
+				type: "item"
+				item: "minecraft:coal"
+			}]
+		}
+		{
+			x: 2.0d
+			y: 0.0d
+			id: "00000000000000B0"
+			dependencies: ["00000000000000A0"]
+			tasks: [{
+				id: "00000000000000B1"
+				type: "item"
+				item: "minecraft:iron_ingot"
+			}]
+		}
+		{
+			x: 4.0d
+			y: 0.0d
+			id: "00000000000000C0"
+			shape: "octagon"
+			dependencies: ["00000000000000B0"]
+			tasks: [{
+				id: "00000000000000C1"
+				type: "item"
+				item: "minecraft:diamond"
+			}]
+		}
+	]
+}

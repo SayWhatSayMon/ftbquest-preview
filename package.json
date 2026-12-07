@@ -1,0 +1,42 @@
+{
+  "name": "ftbq-preview",
+  "displayName": "FTB Quests Preview",
+  "description": "Live-Vorschau für FTB-Quests-Kapitel (.snbt) mit Verbindungen, Pan/Zoom und Index-Cache",
+  "version": "0.0.2",
+  "publisher": "local",
+  "license": "UNLICENSED",
+  "engines": { "vscode": "^1.85.0" },
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "ftbqPreview.open",
+        "title": "FTB Quests: Vorschau öffnen",
+        "icon": "$(open-preview)"
+      },
+      {
+        "command": "ftbqPreview.reindex",
+        "title": "FTB Quests: Index neu aufbauen"
+      }
+    ],
+    "menus": {
+      "editor/title": [
+        {
+          "command": "ftbqPreview.open",
+          "when": "resourceExtname == .snbt",
+          "group": "navigation"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "FTB Quests Preview",
+      "properties": {
+        "ftbqPreview.locale": {
+          "type": "string",
+          "default": "en_us",
+          "description": "Sprache der Lang-Dateien für Titel (z. B. en_us oder de_de). Fehlende Einträge fallen auf en_us zurück."
+        }
+      }
+    }
+  }
+}
