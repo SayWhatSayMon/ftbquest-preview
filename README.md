@@ -36,8 +36,10 @@ Requirements: [Visual Studio Code](https://code.visualstudio.com/) 1.85 or newer
 
 **Install permanently**
 
+Download latest release or do:
+
 ```
-npx @vscode/vsce package --allow-missing-repository
+npx @vscode/vsce package
 ```
 
 Then in VS Code: Extensions view → **…** → **Install from VSIX…** and pick the created `.vsix` file. Only install VSIX files from sources you trust.

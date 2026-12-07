@@ -4,7 +4,11 @@
   "description": "Live-Vorschau für FTB-Quests-Kapitel (.snbt) mit Verbindungen, Pan/Zoom und Index-Cache",
   "version": "0.0.2",
   "publisher": "local",
-  "license": "UNLICENSED",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SayWhatSayMon/ftbquest-preview/"
+  },
   "engines": { "vscode": "^1.85.0" },
   "main": "./extension.js",
   "contributes": {
